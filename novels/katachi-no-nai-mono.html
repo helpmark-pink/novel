@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>かたちのないもの - ヘルプマークノベル</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Hachi+Maru+Pop&family=Noto+Serif+JP:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="katachi-no-nai-mono.css">
+</head>
+<body>
+    <!-- ヘッダー -->
+    <header class="header">
+        <nav class="nav-menu">
+            <ul class="menu-list">
+                <li class="menu-item"><a href="../index.html">ホーム</a></li>
+                <li class="menu-item"><a href="../pro.html">プロフィール</a></li>
+                <li class="menu-item"><a href="../gyara.html">ギャラリー</a></li>
+                <li class="menu-item"><a href="../oto.html">お問い合わせ</a></li>
+            </ul>
+        </nav>
+        <!-- モバイルメニューボタン -->
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <!-- モバイルメニュー -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-menu-list">
+            <li class="mobile-menu-item"><a href="../index.html">ホーム</a></li>
+            <li class="mobile-menu-item"><a href="../pro.html">プロフィール</a></li>
+            <li class="mobile-menu-item"><a href="../gyara.html">ギャラリー</a></li>
+            <li class="mobile-menu-item"><a href="../oto.html">お問い合わせ</a></li>
+        </ul>
+    </div>
+
+    <!-- 小説コンテンツ -->
+    <main class="novel-container">
+        <article class="novel-content">
+            <div class="novel-header">
+                <h1 class="novel-title">かたちのないもの</h1>
+                <div class="title-decoration">
+                    <span class="decoration-line"></span>
+                    <span class="decoration-dot"></span>
+                    <span class="decoration-line"></span>
+                </div>
+            </div>
+
+            <div class="novel-body">
+                <p class="opening-thought">かたちってなんだろう？</p>
+                
+                <p class="shapes">しかく、さんかく、まる。。。</p>
+                
+                <p>わたしたちの身近に常に存在していて、切っては切り離せないもの。</p>
+                
+                <p>無くてはならないもの。</p>
+                
+                <p class="section-break">しかくを指で作ってみた。</p>
+                
+                <p>間から見える風景はやっぱり何も無かった。</p>
+                
+                <p>いつもの日常だった。</p>
+                
+                <p>でも少しだけ歪んで見えるのはわたしがおかしいからかな。</p>
+                
+                <p>わたしが他の人と違っていると思っているからかな。</p>
+                
+                <p class="section-break">今度は鏡の前で左手の人差し指と親指でまるを作ってみた。</p>
+                
+                <p>鏡越しにのぞく景色はわたしひとりしか存在しなかった。</p>
+                
+                <p>改めて自分の存在をまるの中で見てみる。</p>
+                
+                <p>まるの中に映る漆黒の瞳はなんだか泣いているようだ。</p>
+                
+                <p>もうあの頃には戻れないと思っているからかな。</p>
+                
+                <p>穏やかで平穏な日々を自分から切り捨てたあの頃に。</p>
+                
+                <p class="section-break">なんだか眠たくなってきちゃった。</p>
+                
+                <p>右手から手鏡が滑り落ちる。</p>
+                
+                <p>何かが割れる鈍い音が鼓膜の上から遠く聞こえてくる。</p>
+                
+                <p class="pause">ああ。。</p>
+                
+                <p>そうか。</p>
+                
+                <p>わたしはもうすぐかたちがなくなるんだ。</p>
+                
+                <p>跡形もなく消え去っていくんだ。</p>
+                
+                <p>そして、なくなって青い世界へ羽ばたくんだ。</p>
+                
+                <p>そこはかたちも無く静かな場所。</p>
+                
+                <p>そこで永遠に眠り続けるんだ。</p>
+                
+                <p class="reflection">14年間白い世界に閉じこもって辛かったけど、自然な流れでそうなるなら<br>
+                それも悪くないかな。。。</p>
+                
+                <p class="ending">バイバイ　もうひとりのわたし</p>
+            </div>
+
+            <div class="novel-footer">
+                <div class="support-message">
+                    <p>この作品は創作です。もし心に重いものを感じたら、信頼できる人に話してみてください。</p>
+                    <p>あなたは一人ではありません。</p>
+                </div>
+                <a href="../gyara.html" class="back-button">作品一覧へ戻る</a>
+            </div>
+        </article>
+    </main>
+
+    <!-- Three.js コンテナ -->
+    <div id="canvas-container"></div>
+
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="katachi-no-nai-mono.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ヘルプマークノベル</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Hachi+Maru+Pop&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- ヘッダー -->
+    <header class="header">
+      <nav class="nav-menu">
+        <ul class="menu-list">
+          <li class="menu-item"><a href="index.html">ホーム</a></li>
+          <li class="menu-item"><a href="pro.html">プロフィール</a></li>
+          <li class="menu-item"><a href="gyara.html">ギャラリー</a></li>
+          <li class="menu-item"><a href="oto.html">お問い合わせ</a></li>
+        </ul>
+      </nav>
+      <!-- モバイルメニューボタン -->
+      <button class="mobile-menu-btn" id="mobileMenuBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <!-- モバイルメニュー -->
+    <div class="mobile-menu" id="mobileMenu">
+      <ul class="mobile-menu-list">
+        <li class="mobile-menu-item"><a href="index.html">ホーム</a></li>
+        <li class="mobile-menu-item"><a href="pro.html">プロフィール</a></li>
+        <li class="mobile-menu-item"><a href="gyara.html">ギャラリー</a></li>
+        <li class="mobile-menu-item"><a href="oto.html">お問い合わせ</a></li>
+      </ul>
+    </div>
+
+    <div class="title-overlay">
+      <span class="title-primary">Helpmark</span>
+      <span class="title-secondary">Novel</span>
+    </div>
+
+    <!-- Three.js コンテナ -->
+    <div id="canvas-container"></div>
+
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- GLTFLoader -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

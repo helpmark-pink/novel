@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>お問い合わせ - ヘルプマークノベル</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Hachi+Maru+Pop&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/oto.css">
+</head>
+<body>
+    <!-- ヘッダー -->
+    <header class="header">
+        <nav class="nav-menu">
+            <ul class="menu-list">
+                <li class="menu-item"><a href="index.html">ホーム</a></li>
+                <li class="menu-item"><a href="pro.html">プロフィール</a></li>
+                <li class="menu-item"><a href="gyara.html">ギャラリー</a></li>
+                <li class="menu-item"><a href="oto.html">お問い合わせ</a></li>
+            </ul>
+        </nav>
+        <!-- モバイルメニューボタン -->
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <!-- モバイルメニュー -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-menu-list">
+            <li class="mobile-menu-item"><a href="index.html">ホーム</a></li>
+            <li class="mobile-menu-item"><a href="pro.html">プロフィール</a></li>
+            <li class="mobile-menu-item"><a href="gyara.html">ギャラリー</a></li>
+            <li class="mobile-menu-item"><a href="oto.html">お問い合わせ</a></li>
+        </ul>
+    </div>
+
+    <!-- お問い合わせコンテンツ -->
+    <main class="contact-container">
+        <section class="contact-section">
+            <h1 class="page-title">Contact</h1>
+            
+            <div class="contact-card">
+                <div class="contact-intro">
+                    <p class="intro-text">
+                        作品へのご感想、ご質問、メッセージなど<br>
+                        お気軽にお問い合わせください
+                    </p>
+                    <div class="decoration-stars">
+                        <span>✦</span>
+                        <span>✦</span>
+                        <span>✦</span>
+                    </div>
+                </div>
+
+                <div class="contact-methods">
+                    <!-- X (Twitter) -->
+                    <div class="contact-item">
+                        <div class="contact-icon-wrapper">
+                            <svg class="contact-icon" viewBox="0 0 24 24" width="60" height="60">
+                                <path fill="#1DA1F2" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                            </svg>
+                        </div>
+                        <div class="contact-info">
+                            <h3 class="contact-title">X (Twitter) DM</h3>
+                            <p class="contact-description">
+                                最新情報や作品の裏話も発信中！<br>
+                                お気軽にDMでお声がけください
+                            </p>
+                            <a href="https://x.com/programmer817" target="_blank" rel="noopener noreferrer" class="contact-button">
+                                <span>X でメッセージを送る</span>
+                                <svg class="arrow-icon" viewBox="0 0 24 24" width="20" height="20">
+                                    <path fill="currentColor" d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Instagram -->
+                    <div class="contact-item">
+                        <div class="contact-icon-wrapper">
+                            <svg class="contact-icon" viewBox="0 0 24 24" width="60" height="60">
+                                <defs>
+                                    <linearGradient id="instagram-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#f09433" />
+                                        <stop offset="25%" style="stop-color:#e6683c" />
+                                        <stop offset="50%" style="stop-color:#dc2743" />
+                                        <stop offset="75%" style="stop-color:#cc2366" />
+                                        <stop offset="100%" style="stop-color:#bc1888" />
+                                    </linearGradient>
+                                </defs>
+                                <path fill="url(#instagram-gradient)" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zM5.838 12a6.162 6.162 0 1 1 12.324 0 6.162 6.162 0 0 1-12.324 0zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm4.965-10.405a1.44 1.44 0 1 1 2.881.001 1.44 1.44 0 0 1-2.881-.001z"/>
+                            </svg>
+                        </div>
+                        <div class="contact-info">
+                            <h3 class="contact-title">Instagram DM</h3>
+                            <p class="contact-description">
+                                作品の制作風景やイラストも投稿中！<br>
+                                DMでのメッセージもお待ちしています
+                            </p>
+                            <a href="https://instagram.com/art.yukari817" target="_blank" rel="noopener noreferrer" class="contact-button instagram">
+                                <span>Instagram でメッセージを送る</span>
+                                <svg class="arrow-icon" viewBox="0 0 24 24" width="20" height="20">
+                                    <path fill="currentColor" d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-note">
+                    <div class="note-content">
+                        <h4>お問い合わせについて</h4>
+                        <ul>
+                            <li>作品へのご感想やご意見</li>
+                            <li>執筆のご依頼やコラボレーション</li>
+                            <li>その他、お気軽にメッセージください</li>
+                        </ul>
+                        <p class="response-time">
+                            ※ 返信には数日お時間をいただく場合があります
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- フッター -->
+        <footer class="footer">
+            <p class="copyright">© 2025 helpmark novel. All Rights Reserved.</p>
+        </footer>
+    </main>
+
+    <!-- Three.js コンテナ -->
+    <div id="canvas-container"></div>
+
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- GLTFLoader -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+    
+    <script src="js/oto.js" defer></script>
+</body>
+</html>

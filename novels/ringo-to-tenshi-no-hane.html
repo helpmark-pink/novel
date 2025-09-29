@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>りんごと天使の羽 - ヘルプマークノベル</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Hachi+Maru+Pop&family=Noto+Serif+JP:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="ringo-to-tenshi-no-hane.css">
+</head>
+<body>
+    <!-- ヘッダー -->
+    <header class="header">
+        <nav class="nav-menu">
+            <ul class="menu-list">
+                <li class="menu-item"><a href="../index.html">ホーム</a></li>
+                <li class="menu-item"><a href="../pro.html">プロフィール</a></li>
+                <li class="menu-item"><a href="../gyara.html">ギャラリー</a></li>
+                <li class="menu-item"><a href="../oto.html">お問い合わせ</a></li>
+            </ul>
+        </nav>
+        <!-- モバイルメニューボタン -->
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <!-- モバイルメニュー -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-menu-list">
+            <li class="mobile-menu-item"><a href="../index.html">ホーム</a></li>
+            <li class="mobile-menu-item"><a href="../pro.html">プロフィール</a></li>
+            <li class="mobile-menu-item"><a href="../gyara.html">ギャラリー</a></li>
+            <li class="mobile-menu-item"><a href="../oto.html">お問い合わせ</a></li>
+        </ul>
+    </div>
+
+    <!-- 小説コンテンツ -->
+    <main class="novel-container">
+        <article class="novel-content">
+            <div class="novel-header">
+                <h1 class="novel-title">りんごと天使の羽</h1>
+                <div class="title-decoration">
+                    <span class="decoration-line"></span>
+                    <span class="decoration-dot"></span>
+                    <span class="decoration-line"></span>
+                </div>
+            </div>
+
+            <div class="novel-body">
+                <p class="opening">みんなにはひみつだけど、ぼくのせなかには白い羽がついてるんだ。</p>
+
+                <p>なぜ羽がついたかというと、ママにはないしょで、おばあちゃんの大好きなりんごを食べちゃったからなんだ。</p>
+
+                <p class="scene-break">ある日、学校でお友だちとけんかしちゃった。</p>
+
+                <p class="thought">ぼくはわるくないもん。<br>
+                ぼくはわるくないもん。</p>
+
+                <p>そう思いながらぼくはその日、目をつむりながら、夜のせかいにはいった。</p>
+
+                <p class="dream-start">気がつくと、ぼくは雲の上にいた。</p>
+
+                <p>まわりはふわふわ</p>
+
+                <p>なんだかいいきもちだなあ。</p>
+
+                <p>とおくにキラキラ光るお星さまが見える。</p>
+
+                <p class="exclamation">あ！</p>
+
+                <p>おばあちゃんがいる！</p>
+
+                <p>おばあちゃんはやさしい声でぼくにいった。</p>
+
+                <p class="dialogue">「さあ、こわくないよ。ゆうきを出して」</p>
+
+                <p>ぼくはおばあちゃんと手をつないで前へ進んだ。</p>
+
+                <p>せなかについている白い羽がつばさを立ててはばたいた。</p>
+
+                <p class="journey">ぼくはおばあちゃんと夜のせかいを旅した。</p>
+
+                <p class="magical">ぎん色にかがやくまるい月。<br>
+                七色に光る夜空。<br>
+                黄色いはとがぼくににっこりする。</p>
+
+                <p>青色の風がぼくとおばあちゃんをつつみこむ。</p>
+
+                <p>やがて白いきりが出てくるころには、明るくかがやいていた世界も終わりをむかえた。</p>
+
+                <p class="scene-break">朝のたいようが、かがやいているときに、ぼくはママに起こされた。</p>
+
+                <p>ママはぼくに小さな声で話しかけた。</p>
+
+                <p class="dialogue mama">「きのう、おばあちゃんはお空に行ったのよ」</p>
+
+                <p class="realization">そうだよ。ママ。ぼくはきのうおばあちゃんとお空をとんで夜のせかいを旅したんだ。</p>
+
+                <p>朝ごはんのデザートはうさぎの形をしたりんごだった。</p>
+
+                <p>あまくて少しすっぱいりんごを食べ終わった。</p>
+
+                <p class="promise">おばあちゃん。</p>
+
+                <p>きょう、学校でお友だちに「ごめんね」って言うよ。</p>
+
+                <p>ぼくとお空をとんでくれてありがとう。</p>
+
+                <p class="ending">ママに見おくられながら学校へ走って行くぼくのせなかに、もう白い羽はなかった。</p>
+            </div>
+
+            <div class="novel-footer">
+                <a href="../gyara.html" class="back-button">作品一覧へ戻る</a>
+            </div>
+        </article>
+    </main>
+
+    <!-- Three.js コンテナ -->
+    <div id="canvas-container"></div>
+
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="ringo-to-tenshi-no-hane.js" defer></script>
+</body>
+</html>

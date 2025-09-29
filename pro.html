@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>プロフィール - ヘルプマークノベル</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Hachi+Maru+Pop&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/pro.css">
+</head>
+<body>
+    <!-- ヘッダー -->
+    <header class="header">
+        <nav class="nav-menu">
+            <ul class="menu-list">
+                <li class="menu-item"><a href="index.html">ホーム</a></li>
+                <li class="menu-item"><a href="pro.html">プロフィール</a></li>
+                <li class="menu-item"><a href="gyara.html">ギャラリー</a></li>
+                <li class="menu-item"><a href="oto.html">お問い合わせ</a></li>
+            </ul>
+        </nav>
+        <!-- モバイルメニューボタン -->
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <!-- モバイルメニュー -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-menu-list">
+            <li class="mobile-menu-item"><a href="index.html">ホーム</a></li>
+            <li class="mobile-menu-item"><a href="pro.html">プロフィール</a></li>
+            <li class="mobile-menu-item"><a href="gyara.html">ギャラリー</a></li>
+            <li class="mobile-menu-item"><a href="oto.html">お問い合わせ</a></li>
+        </ul>
+    </div>
+
+    <!-- プロフィールコンテンツ -->
+    <main class="profile-container">
+        <section class="profile-section">
+            <h1 class="page-title">Profile</h1>
+            
+            <div class="profile-card">
+                <div class="profile-image-wrapper">
+                    <img src="pro.png" alt="プロフィール画像" class="profile-image">
+                    <div class="image-decoration"></div>
+                </div>
+                
+                <div class="profile-content">
+                    <h2 class="profile-name">作家プロフィール</h2>
+                    
+                    <div class="profile-text">
+                        <p class="intro-text">
+                            小説を書くことが私の人生です。<br>
+                            純文学の世界に魅せられ、言葉で世界を描き続けています。
+                        </p>
+                        
+                        <div class="profile-detail">
+                            <h3>私と小説の出会い</h3>
+                            <p>
+                                初めて小説を書いたのは小学生の時でした。原稿用紙に向かって、想像の世界を言葉に変えていく喜びを知ったあの日から、私の創作の旅は始まりました。
+                            </p>
+                        </div>
+                        
+                        <div class="profile-detail">
+                            <h3>日々の研究と挑戦</h3>
+                            <p>
+                                現在は芥川賞やノーベル文学賞を受賞した作品を読み込み、文学の技法や表現を日々研究しています。偉大な作家たちの言葉から学び、自分の文体を磨き続けています。
+                            </p>
+                        </div>
+                        
+                        <div class="profile-detail">
+                            <h3>新たなステージへ</h3>
+                            <p>
+                                今回、初めて大きな文学賞に挑戦しました。これは私にとって大きな一歩です。これからも様々な文学賞に挑戦し続け、より多くの読者に作品を届けたいと考えています。
+                            </p>
+                        </div>
+                        
+                        <div class="profile-detail last-detail">
+                            <h3>作品について</h3>
+                            <p>
+                                このホームページでは、これまでに書き上げた短編小説を掲載しています。一つ一つの作品に込めた想いを、ぜひ感じていただければ幸いです。
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="profile-links">
+                        <a href="gyara.html" class="profile-link">作品を読む</a>
+                        <a href="oto.html" class="profile-link">お問い合わせ</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Three.js コンテナ -->
+    <div id="canvas-container"></div>
+
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- GLTFLoader -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+    
+    <script src="js/pro.js" defer></script>
+</body>
+</html>
