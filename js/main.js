@@ -129,7 +129,7 @@ function loadUsagiModel() {
       usagiModel = gltf.scene;
 
       // モデルの位置とスケール調整
-      usagiModel.position.set(0, -1.7, 0);
+      usagiModel.position.set(0, -3.0, 0);
       usagiModel.scale.set(1.0, 1.0, 1.0);
 
       // 影を有効化
@@ -169,7 +169,7 @@ function animate() {
   if (usagiModel) {
     usagiModel.rotation.y += 0.005;
     // ふわふわ浮遊アニメーション
-    usagiModel.position.y = -1.7 + Math.sin(Date.now() * 0.001) * 0.1;
+    usagiModel.position.y = -3.0 + Math.sin(Date.now() * 0.001) * 0.1;
   }
 
   renderer.render(scene, camera);
